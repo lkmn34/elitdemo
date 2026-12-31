@@ -29,7 +29,7 @@ a[href^="tel:"]{white-space:nowrap}.ustbtn{min-height:46px;padding:9px 18px}@med
 .giris{background:var(--bordo);color:#fff;position:relative}
 .giris .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);min-height:570px}
 .giris .yazi{padding:68px 56px 60px max(20px,calc((100vw - 1240px)/2))}.giris .yazi p{font-size:20px;line-height:1.5;margin:20px 0 30px;max-width:30em}
-.giris .foto{position:relative}.giris .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 100%}
+.giris .foto{position:relative}.giris .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
 .giris .dizi{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.giris .dizi a:not(.btn){color:#fff;font-weight:700}
 /* optik form */
 .optik{background:#fff;border:2px solid var(--bordo);border-radius:6px;padding:30px 34px 32px;margin-top:-56px;position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px 48px}
@@ -103,3 +103,6 @@ form{grid-template-columns:1fr;padding:22px 18px}.sayfabas .kap{grid-template-co
 .cubukalt{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;inset:auto 0 0;z-index:25;background:#fff;border-top:1px solid var(--cizgi);padding:9px 14px calc(9px + env(safe-area-inset-bottom));gap:10px}.cubukalt .btn{padding:8px 10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.mekan figure:first-child img{object-position:100% 50%}.yolb{padding-bottom:28px}
+@media(min-width:861px) and (max-width:1200px){.yol{margin:56px 0 60px}.durak p{font-size:15px}}
+@media(max-width:860px){.yolb{padding-bottom:0}.mekan figcaption{position:static;padding:6px 0 0}.mekan img{height:auto}}
