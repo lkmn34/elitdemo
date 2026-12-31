@@ -12,7 +12,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}a{color:var(--bordo);text-underlin
 :focus-visible{outline:3px solid var(--sari);outline-offset:3px}
 .kap{width:min(1240px,100% - 40px);margin-inline:auto}.bolum{padding-block:var(--ara)}.gri{background:var(--gri)}
 .gec{position:absolute;left:-999px}.gec:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
-.oneri{background:var(--lacivert);color:#fff;font-size:14px;text-align:center;padding:7px 16px;line-height:1.4}
+.oneri{background:var(--sari);color:var(--lacivert);font-size:15px;text-align:center;padding:7px 16px;line-height:1.4}.oneri a{display:inline-block;color:var(--lacivert);font-weight:800;padding:4px 6px;white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:11px 24px;border-radius:4px;border:2px solid var(--bordo);background:var(--bordo);color:#fff;font:700 17px/1.2 Metin,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
 .btn:hover{background:var(--koyu)}.btn.bos{background:none;color:var(--bordo)}.btn.bos:hover{background:var(--bordo);color:#fff}
 .btn.sari{background:var(--sari);border-color:var(--sari);color:var(--lacivert)}.btn.sari:hover{background:#fff;border-color:#fff}
@@ -88,7 +88,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--bordo);outline:0;box-
 .cubukalt{display:none}
 @media(max-width:1120px){.ust .menu{display:none}.menubtn{display:block}.menu.acik{display:flex;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 20px 18px;border-bottom:2px solid var(--lacivert)}.menu.acik a{padding:13px 0;border-bottom:1px solid var(--cizgi);font-size:19px}.ust .kap{gap:16px}}
 @media(max-width:860px){
-body{padding-bottom:70px}.ust .kap{height:68px}.marka svg{width:46px;height:44px}.marka{font-size:16px}.ust .btn,.ust .tel{display:none}.oneri{font-size:13px}
+body{padding-bottom:70px}.ust .kap{height:68px}.marka svg{width:46px;height:44px}.marka{font-size:16px}.ust .btn,.ust .tel{display:none}.oneri{font-size:14px}
 .giris .ic{display:flex;flex-direction:column;min-height:0}.giris .yazi{padding:32px 20px 26px}.giris .yazi p{font-size:18px;margin:14px 0 20px}.giris .foto{height:236px}
 .optik{grid-template-columns:1fr;padding:22px 18px 24px;margin-top:-28px;gap:18px}.sonuc{border-left:0;border-top:2px solid var(--cizgi);padding:18px 0 0}
 .bas,.veli,.iki{grid-template-columns:1fr;gap:16px}.bas{margin-bottom:26px}.veli{gap:34px}.iki{gap:26px}
